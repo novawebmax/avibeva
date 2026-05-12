@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AVIBEVA Estudio de Interiorismo | Reformas e interiorismo en Aspe</title>
+  <meta name="description" content="AVIBEVA Estudio de Interiorismo en Aspe, Alicante. Interiorismo, reformas integrales, planos de distribución, renders 3D y dirección de obra." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f6f2eb;
+      --cream: #fffaf2;
+      --dark: #1f1f1c;
+      --text: #4f4a43;
+      --muted: #7b746a;
+      --sand: #c9a875;
+      --sand-dark: #9b7443;
+      --olive: #5d6049;
+      --white: #ffffff;
+      --line: rgba(31, 31, 28, 0.12);
+      --shadow: 0 22px 60px rgba(31, 31, 28, 0.12);
+      --radius: 26px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1160px, 92%);
+      margin: 0 auto;
+    }
+
+    .topbar {
+      background: var(--dark);
+      color: rgba(255,255,255,0.82);
+      font-size: 0.86rem;
+      padding: 9px 0;
+    }
+
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(246, 242, 235, 0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 0;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+      color: var(--dark);
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      font-size: 1.25rem;
+    }
+
+    .logo span {
+      margin-top: 5px;
+      font-size: 0.62rem;
+      letter-spacing: 0.27em;
+      color: var(--sand-dark);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--dark);
+    }
+
+    .nav-links a:hover {
+      color: var(--sand-dark);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 999px;
+      padding: 13px 22px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      font-size: 0.93rem;
+    }
+
+    .btn-primary {
+      background: var(--dark);
+      color: var(--white);
+      box-shadow: 0 14px 34px rgba(31, 31, 28, 0.18);
+    }
+
+    .btn-primary:hover {
+      background: var(--olive);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border-color: rgba(31,31,28,0.2);
+      color: var(--dark);
+      background: rgba(255,255,255,0.5);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--sand-dark);
+      color: var(--sand-dark);
+      transform: translateY(-2px);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 82vh;
+      display: grid;
+      align-items: center;
+      padding: 80px 0;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(246,242,235,0.98) 0%, rgba(246,242,235,0.82) 46%, rgba(246,242,235,0.28) 100%),
+        url("https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1800&q=80") center/cover;
+      z-index: -2;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -120px;
+      top: 12%;
+      width: 360px;
+      height: 360px;
+      border-radius: 50%;
+      background: rgba(201,168,117,0.18);
+      z-index: -1;
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      color: var(--sand-dark);
+      letter-spacing: 0.16em;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 15px;
+    }
+
+    h1, h2, h3 {
+      font-family: "Playfair Display", serif;
+      color: var(--dark);
+      line-height: 1.08;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 6.5vw, 6.5rem);
+      margin-bottom: 20px;
+      max-width: 760px;
+    }
+
+    .hero p {
+      max-width: 620px;
+      font-size: 1.08rem;
+      color: var(--text);
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .stat-pill {
+      background: rgba(255,255,255,0.78);
+      border: 1px solid rgba(31,31,28,0.12);
+      border-radius: 999px;
+      padding: 10px 15px;
+      font-weight: 700;
+      color: var(--dark);
+      font-size: 0.9rem;
+    }
+
+    section {
+      padding: 88px 0;
+    }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 32px;
+      margin-bottom: 42px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      max-width: 650px;
+    }
+
+    .section-heading p {
+      max-width: 510px;
+      color: var(--muted);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--cream);
+      border: 1px solid rgba(31,31,28,0.09);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      background: rgba(201,168,117,0.2);
+      color: var(--sand-dark);
+      font-size: 1.35rem;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      font-size: 1.55rem;
+      margin-bottom: 10px;
+    }
+
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .about {
+      background: var(--cream);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 46px;
+      align-items: center;
+    }
+
+    .image-stack {
+      display: grid;
+      grid-template-columns: 1fr 0.8fr;
+      gap: 16px;
+      align-items: end;
+    }
+
+    .image-main, .image-side {
+      border-radius: 34px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .image-main {
+      height: 520px;
+      background-image: url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80");
+    }
+
+    .image-side {
+      height: 340px;
+      background-image: url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80");
+    }
+
+    .about-text h2 {
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      margin-bottom: 20px;
+    }
+
+    .about-text p {
+      margin-bottom: 16px;
+      color: var(--muted);
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .metric {
+      background: var(--bg);
+      border: 1px solid rgba(31,31,28,0.08);
+      border-radius: 22px;
+      padding: 20px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 2.1rem;
+      line-height: 1;
+      color: var(--dark);
+      font-family: "Playfair Display", serif;
+    }
+
+    .service-card ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .service-card li::before {
+      content: "—";
+      color: var(--sand-dark);
+      margin-right: 8px;
+      font-weight: 700;
+    }
+
+    .process {
+      background: var(--dark);
+      color: rgba(255,255,255,0.75);
+    }
+
+    .process h2, .process h3 {
+      color: var(--white);
+    }
+
+    .process .eyebrow {
+      color: var(--sand);
+    }
+
+    .process .card {
+      background: rgba(255,255,255,0.06);
+      border-color: rgba(255,255,255,0.11);
+      box-shadow: none;
+    }
+
+    .process .card p {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .step-number {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--sand);
+      color: var(--dark);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 20px;
+    }
+
+    .project-card {
+      min-height: 440px;
+      border-radius: 34px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: var(--shadow);
+      background-size: cover;
+      background-position: center;
+    }
+
+    .project-card.small {
+      min-height: 210px;
+    }
+
+    .project-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 35%, rgba(0,0,0,0.72));
+    }
+
+    .project-info {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 24px;
+      color: var(--white);
+      z-index: 1;
+    }
+
+    .project-info h3 {
+      color: var(--white);
+      font-size: 1.8rem;
+      margin-bottom: 6px;
+    }
+
+    .side-projects {
+      display: grid;
+      gap: 20px;
+    }
+
+    .testimonials {
+      background: var(--cream);
+    }
+
+    .stars {
+      color: var(--sand-dark);
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .author {
+      margin-top: 18px;
+      color: var(--dark);
+      font-weight: 800;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .contact-item strong {
+      color: var(--dark);
+      display: block;
+    }
+
+    form {
+      display: grid;
+      gap: 13px;
+      margin-top: 18px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      border: 1px solid rgba(31,31,28,0.14);
+      border-radius: 16px;
+      padding: 15px 16px;
+      background: var(--white);
+      color: var(--dark);
+      outline: none;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: var(--sand-dark);
+      box-shadow: 0 0 0 4px rgba(201,168,117,0.16);
+    }
+
+    .map {
+      margin-top: 24px;
+      border-radius: 30px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(31,31,28,0.1);
+    }
+
+    .map iframe {
+      width: 100%;
+      height: 330px;
+      display: block;
+      border: 0;
+    }
+
+    footer {
+      background: var(--dark);
+      color: rgba(255,255,255,0.74);
+      padding: 44px 0;
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      gap: 28px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    footer .logo {
+      color: var(--white);
+    }
+
+    footer .logo span {
+      color: var(--sand);
+    }
+
+    .whatsapp {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #25d366;
+      color: white;
+      font-size: 1.55rem;
+      box-shadow: 0 14px 36px rgba(0,0,0,0.24);
+      z-index: 40;
+    }
+
+    @media (max-width: 980px) {
+      .nav-links {
+        display: none;
+      }
+
+      .grid-3, .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-grid, .projects-grid, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .image-main {
+        height: 420px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .topbar .container {
+        font-size: 0.78rem;
+      }
+
+      section {
+        padding: 64px 0;
+      }
+
+      .section-heading {
+        display: block;
+      }
+
+      .section-heading p {
+        margin-top: 12px;
+      }
+
+      .grid-3, .grid-4, .metrics, .image-stack {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 70px 0;
+      }
+
+      .project-card, .project-card.small {
+        min-height: 330px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>C. Miguel Hernández, 5, 03680 Aspe, Alicante</span>
+      <span>Tel. 622 62 84 49 · Instagram @avibeva</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#inicio" class="logo">
+          AVIBEVA
+          <span>Estudio de Interiorismo</span>
+        </a>
+
+        <div class="nav-links">
+          <a href="#estudio">Estudio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#opiniones">Opiniones</a>
+          <a href="#contacto">Contacto</a>
+          <a class="btn btn-primary" href="tel:622628449">Llamar ahora</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">Interiorismo y reformas en Aspe, Alicante</div>
+
+          <h1>Diseñamos espacios pensados para vivirlos.</h1>
+
+          <p>
+            AVIBEVA Estudio de Interiorismo transforma viviendas y negocios mediante proyectos personalizados,
+            reformas integrales, distribución, renders 3D y dirección de obra.
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:622628449" class="btn btn-primary">Solicitar información</a>
+            <a href="#servicios" class="btn btn-outline">Ver servicios</a>
+          </div>
+
+          <div class="hero-stats">
+            <span class="stat-pill">+300 proyectos realizados</span>
+            <span class="stat-pill">★ 5,0 en Google</span>
+            <span class="stat-pill">70 reseñas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">Qué hacemos</div>
+            <h2>Interiorismo funcional, elegante y personalizado.</h2>
+          </div>
+
+          <p>
+            Desde la primera idea hasta la ejecución final, el estudio acompaña al cliente para crear espacios
+            coherentes, prácticos y con identidad propia.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <div class="icon">⌂</div>
+            <h3>Viviendas</h3>
+            <p>Reformas y diseño de interiores para viviendas actuales, cómodas y adaptadas a cada estilo de vida.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">▤</div>
+            <h3>Negocios</h3>
+            <p>Diseño de locales comerciales, cafeterías y espacios profesionales con imagen cuidada y funcional.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">◫</div>
+            <h3>Distribución</h3>
+            <p>Planos y soluciones de distribución para aprovechar mejor cada metro cuadrado.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">◈</div>
+            <h3>Visualización 3D</h3>
+            <p>Renders 3D para visualizar el resultado antes de empezar la reforma.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="estudio">
+      <div class="container about-grid">
+        <div class="image-stack">
+          <div class="image-main"></div>
+          <div class="image-side"></div>
+        </div>
+
+        <div class="about-text">
+          <div class="eyebrow">El estudio</div>
+
+          <h2>Un equipo cercano, serio y resolutivo.</h2>
+
+          <p>
+            AVIBEVA Estudio de Interiorismo tiene sede en Aspe, Alicante, y trabaja en proyectos de interiorismo,
+            diseño de interiores y reformas integrales en la provincia.
+          </p>
+
+          <p>
+            Su propuesta se basa en una atención personalizada, acompañamiento durante el proceso y soluciones
+            adaptadas al cliente. Las reseñas públicas destacan especialmente la rapidez, la cercanía,
+            la responsabilidad y el buen gusto del equipo.
+          </p>
+
+          <div class="metrics">
+            <div class="metric">
+              <strong>300+</strong>
+              <span>Proyectos realizados</span>
+            </div>
+
+            <div class="metric">
+              <strong>5,0</strong>
+              <span>Valoración media</span>
+            </div>
+
+            <div class="metric">
+              <strong>70</strong>
+              <span>Reseñas públicas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">Servicios</div>
+            <h2>Todo lo necesario para transformar un espacio.</h2>
+          </div>
+
+          <p>
+            Servicios pensados para ordenar el proyecto, anticipar decisiones y conseguir un resultado final coherente.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card service-card">
+            <div class="icon">✎</div>
+            <h3>Proyecto de interiorismo</h3>
+            <p>Diseño completo del espacio, concepto estético, materiales, acabados y soluciones funcionales.</p>
+            <ul>
+              <li>Estudio de necesidades</li>
+              <li>Propuesta de estilo</li>
+              <li>Selección de materiales</li>
+            </ul>
+          </article>
+
+          <article class="card service-card">
+            <div class="icon">▦</div>
+            <h3>Reformas integrales</h3>
+            <p>Transformación completa de viviendas antiguas, locales o espacios que necesitan una renovación profunda.</p>
+            <ul>
+              <li>Planificación de reforma</li>
+              <li>Coordinación de trabajos</li>
+              <li>Resultado llave en mano</li>
+            </ul>
+          </article>
+
+          <article class="card service-card">
+            <div class="icon">▱</div>
+            <h3>Planos de distribución</h3>
+            <p>Optimización de espacios para mejorar circulación, almacenaje, luz natural y funcionalidad.</p>
+            <ul>
+              <li>Nueva distribución</li>
+              <li>Aprovechamiento del espacio</li>
+              <li>Soluciones prácticas</li>
+            </ul>
+          </article>
+
+          <article class="card service-card">
+            <div class="icon">◉</div>
+            <h3>Renders 3D</h3>
+            <p>Visualizaciones realistas para entender cómo quedará el proyecto antes de ejecutarlo.</p>
+            <ul>
+              <li>Imágenes del resultado</li>
+              <li>Prueba de materiales</li>
+              <li>Decisiones más seguras</li>
+            </ul>
+          </article>
+
+          <article class="card service-card">
+            <div class="icon">☷</div>
+            <h3>Dirección de obra</h3>
+            <p>Seguimiento del proyecto para asegurar que la ejecución respeta la idea, el diseño y los acabados.</p>
+            <ul>
+              <li>Control del proceso</li>
+              <li>Coordinación profesional</li>
+              <li>Supervisión de acabados</li>
+            </ul>
+          </article>
+
+          <article class="card service-card">
+            <div class="icon">♡</div>
+            <h3>Asesoramiento</h3>
+            <p>Acompañamiento durante todo el proceso para resolver dudas y tomar mejores decisiones.</p>
+            <ul>
+              <li>Ideas iniciales</li>
+              <li>Elección de estilo</li>
+              <li>Consejo profesional</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">Proceso</div>
+            <h2>De la idea inicial al espacio terminado.</h2>
+          </div>
+
+          <p>
+            Cada proyecto se trabaja con un proceso ordenado para reducir dudas, anticipar problemas y conseguir
+            un resultado claro.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <div class="step-number">1</div>
+            <h3>Escuchamos</h3>
+            <p>Analizamos tus necesidades, estilo de vida, presupuesto aproximado y objetivos del espacio.</p>
+          </article>
+
+          <article class="card">
+            <div class="step-number">2</div>
+            <h3>Diseñamos</h3>
+            <p>Preparamos distribución, concepto visual, materiales, acabados y propuesta de interiorismo.</p>
+          </article>
+
+          <article class="card">
+            <div class="step-number">3</div>
+            <h3>Visualizamos</h3>
+            <p>Mediante renders 3D puedes ver el resultado antes de comenzar la reforma.</p>
+          </article>
+
+          <article class="card">
+            <div class="step-number">4</div>
+            <h3>Ejecutamos</h3>
+            <p>Coordinamos y supervisamos el proceso para que el resultado final sea fiel al proyecto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">Proyectos</div>
+            <h2>Espacios con diseño, orden y personalidad.</h2>
+          </div>
+
+          <p>
+            Ejemplos visuales de tipos de proyectos que puede trabajar un estudio de interiorismo:
+            vivienda, local comercial y reforma integral.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" style="background-image: url('https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=1200&q=80');">
+            <div class="project-info">
+              <h3>Reforma de vivienda</h3>
+              <p>Espacios cálidos, funcionales y adaptados a la vida diaria.</p>
+            </div>
+          </article>
+
+          <div class="side-projects">
+            <article class="project-card small" style="background-image: url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80');">
+              <div class="project-info">
+                <h3>Interiorismo comercial</h3>
+                <p>Locales con identidad propia.</p>
+              </div>
+            </article>
+
+            <article class="project-card small" style="background-image: url('https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=900&q=80');">
+              <div class="project-info">
+                <h3>Diseño personalizado</h3>
+                <p>Materiales, luz y distribución.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="opiniones">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">Opiniones</div>
+            <h2>Confianza local y clientes satisfechos.</h2>
+          </div>
+
+          <p>
+            Las reseñas públicas destacan la profesionalidad, cercanía, rapidez y tranquilidad que transmite el equipo.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="stars">★★★★★</span>
+            <p>“Rápidos, resolutivos y cercanos. Una elección muy acertada para llevar un proyecto de reforma.”</p>
+            <div class="author">Cliente particular</div>
+          </article>
+
+          <article class="card">
+            <span class="stars">★★★★★</span>
+            <p>“Reformaron mi cafetería e hicieron un trabajo espectacular. El resultado final superó las expectativas.”</p>
+            <div class="author">Proyecto comercial</div>
+          </article>
+
+          <article class="card">
+            <span class="stars">★★★★★</span>
+            <p>“Da mucha tranquilidad contar con profesionales serios, responsables y con buen gusto.”</p>
+            <div class="author">Reforma integral</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">Contacto</div>
+            <h2>Cuéntanos qué espacio quieres transformar.</h2>
+          </div>
+
+          <p>
+            Contacta con AVIBEVA para pedir información sobre proyectos de interiorismo, reformas o asesoramiento.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <article class="card">
+            <h3>Información</h3>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span>📍</span>
+                <div>
+                  <strong>Dirección</strong>
+                  <p>C. Miguel Hernández, 5, 03680 Aspe, Alicante</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span>☎</span>
+                <div>
+                  <strong>Teléfono</strong>
+                  <p><a href="tel:622628449">622 62 84 49</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span>◎</span>
+                <div>
+                  <strong>Instagram</strong>
+                  <p><a href="https://www.instagram.com/avibeva/" target="_blank" rel="noopener">@avibeva</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span>⌁</span>
+                <div>
+                  <strong>Web oficial</strong>
+                  <p><a href="https://avibeva.com" target="_blank" rel="noopener">avibeva.com</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span>⏱</span>
+                <div>
+                  <strong>Horario</strong>
+                  <p>Horario semanal no publicado. Confirmar directamente con la empresa antes de mostrarlo como definitivo.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Solicita información</h3>
+            <p>Rellena el formulario y se abrirá WhatsApp con el mensaje preparado.</p>
+
+            <form onsubmit="sendMessage(event)">
+              <input type="text" id="name" placeholder="Tu nombre" required>
+              <input type="tel" id="phone" placeholder="Tu teléfono" required>
+
+              <select id="service" required>
+                <option value="">Tipo de proyecto</option>
+                <option value="Proyecto de interiorismo">Proyecto de interiorismo</option>
+                <option value="Reforma integral">Reforma integral</option>
+                <option value="Planos de distribución">Planos de distribución</option>
+                <option value="Renders 3D">Renders 3D</option>
+                <option value="Dirección de obra">Dirección de obra</option>
+                <option value="Asesoramiento">Asesoramiento</option>
+              </select>
+
+              <textarea id="message" placeholder="Cuéntanos brevemente qué necesitas" required></textarea>
+
+              <button type="submit" class="btn btn-primary">Enviar por WhatsApp</button>
+            </form>
+          </article>
+        </div>
+
+        <div class="map">
+          <iframe
+            title="Mapa AVIBEVA Estudio de Interiorismo"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=C.%20Miguel%20Hern%C3%A1ndez%2C%205%2C%2003680%20Aspe%2C%20Alicante&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">
+          AVIBEVA
+          <span>Estudio de Interiorismo</span>
+        </div>
+        <p>Interiorismo, reformas integrales y diseño de espacios en Aspe, Alicante.</p>
+      </div>
+
+      <div>
+        <p>AVIBEVA ESTUDIO DE INTERIORISMO SL</p>
+        <p>C. Miguel Hernández, 5 · 03680 Aspe, Alicante</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/34622628449" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">☏</a>
+
+  <script>
+    function sendMessage(event) {
+      event.preventDefault();
+
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+
+      const text = `Hola AVIBEVA, soy ${name}. Mi teléfono es ${phone}. Me gustaría recibir información sobre: ${service}. Detalles: ${message}`;
+      const url = `https://wa.me/34622628449?text=${encodeURIComponent(text)}`;
+
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
